@@ -11,8 +11,8 @@
     ];
   };
 
-  fileSystems."/mnt/reinas" = {
-    device = "//192.168.1.209/Medias";
+  fileSystems."/mnt/mitsuki" = {
+    device = "//192.168.1.201/Medias";
     fsType = "cifs";
     options = [
       "credentials=/etc/samba/credentials"
