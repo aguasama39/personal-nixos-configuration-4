@@ -6,6 +6,7 @@
     ./kitty.nix
     ./git.nix
     ./fastfetch.nix
+    ./mpd.nix
   ];
 
   home.username = "paulcho";
