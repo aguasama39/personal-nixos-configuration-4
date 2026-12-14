@@ -18,6 +18,7 @@
     brave-origin
     mpv
     youtube-tui
+    rmpc
   ];
 
 }
