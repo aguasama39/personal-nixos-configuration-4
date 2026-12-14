@@ -15,7 +15,6 @@
     nicotine-plus
     pavucontrol
     kdePackages.filelight
-    brave
     brave-origin
     mpv
     youtube-tui
